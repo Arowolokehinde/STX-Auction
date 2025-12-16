@@ -1,0 +1,18 @@
+---
+id: 0
+name: Mainnet deployment
+network: mainnet
+stacks-node: "https://api.hiro.so"
+bitcoin-node: "http://blockstack:blockstacksystem@bitcoin.blockstack.com:8332"
+plan:
+  batches:
+    - id: 0
+      transactions:
+        - contract-publish:
+            contract-name: StxAuction
+            expected-sender: SPVNRH0FC9XJP8J18C92J09MNBS2BS2TW55MYA15
+            cost: 57160
+            path: contracts/StxAuction.clar
+            anchor-block-only: true
+            clarity-version: 4
+      epoch: "3.3"
